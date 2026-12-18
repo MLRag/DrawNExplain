@@ -1,0 +1,91 @@
+{
+  "Session": {
+    "Language": "en-IN",
+    "Duration_Seconds": 69.8
+  },
+  "Pages": [
+    {
+      "Page_Number": 1,
+      "Mode": "Whiteboard",
+      "Whiteboard_Number": 1,
+      "Page_Title": "Whiteboard 1",
+      "Page_URL": "",
+      "Screenshot_Name": "images/page-1.png"
+    },
+    {
+      "Page_Number": 2,
+      "Mode": "Web page",
+      "Whiteboard_Number": null,
+      "Page_Title": "Google",
+      "Page_URL": "https://www.google.com/?zx=1797614061018",
+      "Screenshot_Name": "images/page-2.png"
+    }
+  ],
+  "User_Question": "",
+  "Drawings": [
+    {
+      "ID": "Pen-1",
+      "Page_Number": 1,
+      "Tool": "Pen",
+      "Color": "red",
+      "Spoken_At_Seconds": 5.1,
+      "What_User_Said": "This is a line",
+      "Meaning": "Drawn on Whiteboard 1 to sketch a basic line."
+    },
+    {
+      "ID": "Box-1",
+      "Page_Number": 1,
+      "Tool": "Box",
+      "Color": "red",
+      "Spoken_At_Seconds": 11.7,
+      "What_User_Said": "We have a road",
+      "Meaning": "Drawn on Whiteboard 1 to represent a road section."
+    },
+    {
+      "ID": "Arrow-1",
+      "Page_Number": 1,
+      "Tool": "Arrow",
+      "Color": "red",
+      "Spoken_At_Seconds": 20.1,
+      "What_User_Said": "Lane marker",
+      "Meaning": "Drawn on Whiteboard 1 to designate a lane marker."
+    },
+    {
+      "ID": "Box-2",
+      "Page_Number": 2,
+      "Tool": "Box",
+      "Color": "green",
+      "Spoken_At_Seconds": 44.6,
+      "What_User_Said": "Click here to send voice",
+      "Meaning": "Highlights the microphone/voice search icon on Google (Page 2) to indicate where to send voice input."
+    },
+    {
+      "ID": "Box-3",
+      "Page_Number": 2,
+      "Tool": "Box",
+      "Color": "green",
+      "Spoken_At_Seconds": 54.4,
+      "What_User_Said": "Click here to create images",
+      "Meaning": "Highlights the AI Mode button on Google (Page 2), associating it with creative features."
+    },
+    {
+      "ID": "Circle-1",
+      "Page_Number": 2,
+      "Tool": "Circle",
+      "Color": "green",
+      "Spoken_At_Seconds": null,
+      "What_User_Said": "",
+      "Meaning": "Circles the 'Create images' button on Google (Page 2)."
+    }
+  ],
+  "Transcript": "This is a line We have a road Lane marker Click here to send voice Click here to create images",
+  "Answer": {
+    "Summary": "The user demonstrated two separate tasks across two pages: sketching a simple road with a lane marker on a whiteboard, and then highlighting Google search UI options for voice input and image generation.",
+    "Explanation": "On Whiteboard 1 (Page 1), the user drew Pen-1 as a baseline, Box-1 representing a road boundary, and Arrow-1 indicating a lane marker. The user then navigated to Google on Page 2, switching from custom diagramming to explaining UI features. There, Box-2 identifies the voice input option, while Box-3 and Circle-1 highlight AI features for generating images.",
+    "Next_Steps": [
+      "Clarify the intended relationship between the road drawing on Page 1 and the Google UI features on Page 2.",
+      "Click the voice search button highlighted by Box-2 to test voice queries.",
+      "Select the 'Create images' button circled in Circle-1 to test image generation prompts."
+    ]
+  }
+}
